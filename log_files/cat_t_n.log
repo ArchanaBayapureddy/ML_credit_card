@@ -1,0 +1,9 @@
+2025-11-21 12:26:09,262 - INFO - Error in Line no : 25 : due to [Errno 13] Permission denied: 'C:\\Users\\ARCHANA BAYAPUREDDY\\Downloads\\ML_project_credit\\credit_card\\log_files'
+2025-11-21 12:26:09,262 - INFO - Error in Line no : 46 : due to 'CREDIT_CARD_INFO' object has no attribute 'X_train'
+2025-11-21 12:26:09,262 - INFO - Error in Line no : 66 : due to 'CREDIT_CARD_INFO' object has no attribute 'X_train_num'
+2025-11-21 12:26:09,263 - INFO - Error in Line no : 74 : due to 'CREDIT_CARD_INFO' object has no attribute 'X_train_num'
+2025-11-21 12:26:09,263 - INFO - Before Feature selection
+2025-11-21 12:26:09,263 - INFO - Error in Line no : 88 : due to 'CREDIT_CARD_INFO' object has no attribute 'X_train_num'
+2025-11-21 12:26:09,263 - INFO - Before Converting into Numeircal
+2025-11-21 12:26:09,263 - INFO - Error in Line no : 110 : due to 'CREDIT_CARD_INFO' object has no attribute 'X_train_cat'
+2025-11-21 12:26:09,263 - INFO - Error in Line no : 152 : due to 'CREDIT_CARD_INFO' object has no attribute 'y_train'
